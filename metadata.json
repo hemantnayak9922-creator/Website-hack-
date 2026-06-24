@@ -1,0 +1,6 @@
+{
+  "name": "EduSpider Portal",
+  "description": "An intelligent educational link scraper, indexer, and research organizer that extracts, catalogs, and summarizes learning resources using AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
